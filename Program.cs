@@ -7,6 +7,7 @@ builder.Services.AddOpenApi();
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
+// Expose OpenAPI/Swagger documents and Swagger UI in development mode
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
