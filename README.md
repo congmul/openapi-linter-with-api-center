@@ -1,0 +1,1 @@
+# OpenAPI Linter with API Center (Azure)
