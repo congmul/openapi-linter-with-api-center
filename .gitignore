@@ -1,0 +1,9 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+
+# macOS metadata
+.DS_Store
+
+# Local Visual Studio cache
+.vs/
